@@ -4,86 +4,235 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="අන්දරවැව ධර්මදූත ආශ්‍රමයේ නිල වෙබ් අඩවිය">
 <title>අන්දරවැව ධර්මදූත ආශ්‍රමය</title>
-<meta name="description" content="අන්දරවැව ධර්මදූත ආශ්‍රමයේ නිල වෙබ් අඩවිය. ධර්ම දේශනා, පින්කම් සහ බෞද්ධ තොරතුරු.">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- font-family:'Noto Sans Sinhala',sans-serif;
- background:#fffdf7;color:#29251c;
+html {
+  scroll-behavior: smooth;
 }
-header{
- background:#fff;
- padding:15px 7%;
- display:flex;align-items:center;
- justify-content:space-between;
- position:sticky;top:0;z-index:10;
- box-shadow:0 2px 15px #0001;
+
+body {
+  font-family: 'Noto Sans Sinhala', sans-serif;
+  background: #fffdf7;
+  color: #332919;
 }
-.logo{color:#9c701b;font-weight:800;font-size:19px}
-nav{display:flex;gap:20px}
-nav a{color:#51452d;text-decoration:none;font-size:13px}
-nav a:hover{color:#bd8c2e}
-.hero{
- min-height:570px;
- display:flex;align-items:center;justify-content:center;
- text-align:center;padding:60px 20px;
- background:linear-gradient(135deg,#4a3515,#98702c,#d5b66c);
- color:white;
+
+header {
+  background: #fff;
+  padding: 16px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 15px #0001;
 }
-.hero-content{max-width:850px}
-.hero .symbol{font-size:65px;margin-bottom:15px}
-.hero h1{font-size:clamp(27px,5vw,48px);line-height:1.7}
-.hero p{font-size:17px;margin:15px 0 30px}
-.btn{
- display:inline-block;padding:13px 28px;
- background:#fff;color:#795315;
- border-radius:30px;text-decoration:none;
- font-weight:700;margin:5px;
+
+.logo {
+  color: #a47724;
+  font-weight: 800;
+  font-size: 20px;
 }
-.btn:hover{background:#f4e5bc}
-section{padding:75px 8%;text-align:center}
-.section-title{font-size:29px;color:#92671c;margin-bottom:15px}
-.line{width:75px;height:3px;background:#c49a43;margin:15px auto 35px}
-.about{background:#fff}
-.about p{max-width:800px;margin:auto;line-height:2.2;color:#635c50}
-.cards{
- display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
- gap:22px;margin-top:35px;
+
+nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
 }
-.card{
- background:white;padding:30px 22px;
- border-radius:15px;box-shadow:0 5px 25px #0000000c;
- border:1px solid #f0e4c9;
+
+nav a {
+  text-decoration: none;
+  color: #51452d;
+  font-size: 13px;
 }
-.card .icon{font-size:43px;margin-bottom:15px}
-.card h3{color:#956c24;margin-bottom:12px;font-size:18px}
-.card p{font-size:14px;line-height:2;color:#666}
-.video-section{background:#f8f2e5}
-.video-box{
- max-width:700px;margin:25px auto;
- padding:45px 20px;background:#fff;
- border-radius:15px;border:1px solid #eadbb9;
+
+nav a:hover {
+  color: #bd8c2e;
 }
-.video-box a{color:#a47725;font-weight:bold}
-.gallery-note{color:#777;line-height:2}
-.contact{background:#fff}
-footer{
- background:#342818;color:#f8e8c4;
- text-align:center;padding:35px 15px;
- line-height:2.2;font-size:13px;
+
+.hero {
+  min-height: 600px;
+  background: linear-gradient(135deg,#3c2b13,#98702c,#d7b96d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 60px 20px;
 }
-footer strong{color:#e3bd70}
-@media(max-width:700px){
- header{flex-direction:column;gap:12px;padding:14px 8px}
- nav{gap:12px;flex-wrap:wrap;justify-content:center}
- nav a{font-size:11px}
- section{padding:55px 6%}
- .hero{min-height:470px}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.symbol {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(27px,5vw,48px);
+  line-height: 1.7;
+}
+
+.hero p {
+  margin: 20px 0 30px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  background: white;
+  color: #795315;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.section-title {
+  color: #92671c;
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.line {
+  width: 75px;
+  height: 3px;
+  background: #c49a43;
+  margin: 15px auto 35px;
+}
+
+.about p {
+  max-width: 850px;
+  margin: auto;
+  line-height: 2.2;
+  color: #635c50;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #0000000c;
+  border: 1px solid #f0e4c9;
+}
+
+.card .icon {
+  font-size: 43px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: #956c24;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 2;
+  color: #666;
+}
+
+.video-section {
+  background: #f8f2e5;
+}
+
+.video-box {
+  max-width: 800px;
+  margin: 25px auto;
+  padding: 30px 20px;
+  background: white;
+  border-radius: 15px;
+  border: 1px solid #eadbb9;
+}
+
+.video-box iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 10px;
+}
+
+.gallery {
+  background: white;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.contact {
+  background: #fff;
+}
+
+footer {
+  background: #342818;
+  color: #f8e8c4;
+  text-align: center;
+  padding: 35px 15px;
+  line-height: 2.2;
+}
+
+footer strong {
+  color: #e3bd70;
+}
+
+@media(max-width:700px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 8px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  section {
+    padding: 55px 6%;
+  }
+
+  .hero {
+    min-height: 470px;
+  }
 }
 </style>
 </head>
@@ -91,148 +240,124 @@ footer strong{color:#e3bd70}
 <body>
 
 <header>
- <div class="logo">☸ ධර්මදූත ආශ්‍රමය</div>
- <nav>
-  <a href="#home">මුල් පිටුව</a>
-  <a href="#about">අප ගැන</a>
-  <a href="#activities">පින්කම්</a>
-  <a href="#dhamma">ධර්ම දේශනා</a>
-  <a href="#contact">සම්බන්ධ වන්න</a>
- </nav>
+  <div class="logo">☸ ධර්මදූත ආශ්‍රමය</div>
+  <nav>
+    <a href="#home">මුල් පිටුව</a>
+    <a href="#about">අප ගැන</a>
+    <a href="#activities">පින්කම්</a>
+    <a href="#dhamma">ධර්ම දේශනා</a>
+    <a href="#gallery">ඡායාරූප</a>
+    <a href="#contact">සම්බන්ධ වන්න</a>
+  </nav>
 </header>
 
 <div class="hero" id="home">
- <div class="hero-content">
-  <div class="symbol">☸</div>
-  <h1>අන්දරවැව ධර්මදූත ආශ්‍රමය</h1>
-  <p>සියලු සත්වයෝ නිදුක් වෙත්වා! නිරෝගී වෙත්වා! සුවපත් වෙත්වා!</p>
-  <a class="btn" href="#about">අපගේ විහාරස්ථානය</a>
-  <a class="btn" href="#dhamma">ධර්ම දේශනා</a>
- </div>
+  <div class="hero-content">
+    <div class="symbol">☸</div>
+    <h1>අන්දරවැව ධර්මදූත ආශ්‍රමය</h1>
+    <p>සියලු සත්වයෝ නිදුක් වෙත්වා! නිරෝගී වෙත්වා! සුවපත් වෙත්වා!</p>
+    <a class="btn" href="#about">අපගේ ආශ්‍රමය</a>
+    <a class="btn" href="#dhamma">ධර්ම දේශනා</a>
+  </div>
 </div>
 
 <section class="about" id="about">
- <h2 class="section-title">අපගේ විහාරස්ථානය</h2>
- <div class="line"></div>
- <p>
-  අන්දරවැව ධර්මදූත ආශ්‍රමයේ නිල වෙබ් අඩවිය වෙත
-  ඔබ සැම සාදරයෙන් පිළිගනිමු.
-  බුදු දහමේ උතුම් පණිවිඩය සැමට බෙදා දීම,
-  ආගමික වැඩසටහන් සහ පින්කම් පිළිබඳ තොරතුරු
-  ඔබ වෙත සමීප කිරීම අපගේ අරමුණයි.
- </p>
+  <h2 class="section-title">අපගේ විහාරස්ථානය</h2>
+  <div class="line"></div>
+  <p>
+    අන්දරවැව ධර්මදූත ආශ්‍රමයේ නිල වෙබ් අඩවිය වෙත
+    ඔබ සැම සාදරයෙන් පිළිගනිමු.
+    බුදු දහමේ උතුම් පණිවිඩය සැමට බෙදා දීම,
+    ආගමික වැඩසටහන් සහ පින්කම් පිළිබඳ තොරතුරු
+    ඔබ වෙත සමීප කිරීම අපගේ අරමුණයි.
+  </p>
 </section>
 
 <section id="activities">
- <h2 class="section-title">ආගමික වැඩසටහන් හා පින්කම්</h2>
- <div class="line"></div>
- <div class="cards">
-  <div class="card">
-   <div class="icon">🙏</div>
-   <h3>බුද්ධ පූජා</h3>
-   <p>උදෑසන සහ සවස පවත්වනු ලබන බුද්ධ පූජාමය වැඩසටහන්.</p>
+  <h2 class="section-title">ආගමික වැඩසටහන් හා පින්කම්</h2>
+  <div class="line"></div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🙏</div>
+      <h3>බුද්ධ පූජා</h3>
+      <p>උදෑසන සහ සවස පවත්වනු ලබන බුද්ධ පූජාමය වැඩසටහන්.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📿</div>
+      <h3>සෙත් පිරිත්</h3>
+      <p>ආශිර්වාදාත්මක සෙත් පිරිත් දේශනා සහ පින්කම්.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌼</div>
+      <h3>බෝධි පූජා</h3>
+      <p>ආශිර්වාදාත්මක බෝධි පූජාමය වැඩසටහන්.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛕</div>
+      <h3>කඨින පින්කම්</h3>
+      <p>වාර්ෂික කඨින මහා පූජෝත්සවය සහ ආගමික වැඩසටහන්.</p>
+    </div>
   </div>
-  <div class="card">
-   <div class="icon">📿</div>
-   <h3>සෙත් පිරිත්</h3>
-   <p>ආශිර්වාදාත්මක සෙත් පිරිත් දේශනා සහ පින්කම්.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🌼</div>
-   <h3>බෝධි පූජා</h3>
-   <p>ආශිර්වාදාත්මක බෝධි පූජාමය වැඩසටහන්.</p>
-  </div>
-  <div class="card">
-   <div class="icon">🛕</div>
-   <h3>කඨින පින්කම්</h3>
-   <p>වාර්ෂික කඨින මහා පූජෝත්සවය සහ ආගමික වැඩසටහන්.</p>
-  </div>
- </div>
 </section>
 
 <section class="video-section" id="dhamma">
- <h2 class="section-title">ධර්ම දේශනා සහ වීඩියෝ</h2>
- <div class="line"></div>
- <div class="video-box">
-  <div style="font-size:55px">▶️</div>
-  <h3>අපගේ YouTube නාලිකාව</h3>
-  <p style="margin:15px;color:#666;line-height:2">
-   ධර්ම දේශනා, සෙත් පිරිත්, බුද්ධ පූජා සහ
-   ආගමික වැඩසටහන් නැරඹීමට අපගේ YouTube
-   නාලිකාව වෙත පිවිසෙන්න.
+  <h2 class="section-title">ධර්ම දේශනා සහ වීඩියෝ</h2>
+  <div class="line"></div>
+
+  <div class="video-box">
+    <h3>අපගේ YouTube නාලිකාව</h3>
+    <p style="margin:15px;color:#666;line-height:2">
+      ධර්ම දේශනා, සෙත් පිරිත්, බුද්ධ පූජා සහ
+      ආගමික වැඩසටහන් නැරඹීමට අපගේ YouTube නාලිකාවට පිවිසෙන්න.
+    </p>
+
+    <iframe
+      src="https://www.youtube.com/embed?listType=user_uploads&list=DarmaduthaTempleAndarawewa"
+      title="Darmadutha Temple Videos"
+      allowfullscreen>
+    </iframe>
+
+    <br><br>
+
+    <a class="btn"
+       href="https://www.youtube.com/@DarmaduthaTempleAndarawewa"
+       target="_blank">
+       YouTube Channel එක Subscribe කරන්න
+    </a>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <h2 class="section-title">ඡායාරූප එකතුව</h2>
+  <div class="line"></div>
+
+  <div class="gallery-grid">
+    <img src="images/photo1.jpg" alt="ආශ්‍රමයේ ඡායාරූපය">
+    <img src="images/photo2.jpg" alt="ආගමික වැඩසටහන">
+    <img src="images/photo3.jpg" alt="විහාරස්ථානය">
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">අපව සම්බන්ධ කරගන්න</h2>
+  <div class="line"></div>
+
+  <p style="line-height:2.5;color:#655b49">
+    අන්දරවැව ධර්මදූත ආශ්‍රමය<br>
+    ශ්‍රී ලංකාව<br>
+    දුරකථන: [දුරකථන අංකය ඇතුළත් කරන්න]
   </p>
-  <a href="https://www.youtube.com/" target="_blank">
-   YouTube නාලිකාව බලන්න
-  </a>
- </div>
-</section>
-
-<section id="gallery">
- <h2 class="section-title">ඡායාරූප එකතුව</h2>
- <div class="line"></div>
- <p class="gallery-note">
-  අපගේ විහාරස්ථානයේ සහ ආගමික වැඩසටහන්වල
-  ඡායාරූප ඉදිරියේදී මෙහි පළ කෙරේ.
- </p>
-</section>
-
-<section class="contact" id="contact">
- <h2 class="section-title">අපව සම්බන්ධ කරගන්න</h2>
- <div class="line"></div>
- <p style="line-height:2.5;color:#655b49">
-  අන්දරවැව ධර්මදූත ආශ්‍රමය<br>
-  ශ්‍රී ලංකාව<br>
-  දුරකථන: [දුරකථන අංකය ඇතුළත් කරන්න]
- </p>
 </section>
 
 <footer>
- <strong>☸ අන්දරවැව ධර්මදූත ආශ්‍රමය ☸</strong>
- <p>සියලු සත්වයෝ නිදුක් වෙත්වා!</p>
- <p>© 2026 සියලු හිමිකම් ඇවිරිණි.</p>
+  <strong>☸ අන්දරවැව ධර්මදූත ආශ්‍රමය ☸</strong>
+  <p>සියලු සත්වයෝ නිදුක් වෙත්වා!</p>
+  <p>© 2026 සියලු හිමිකම් ඇවිරිණි.</p>
 </footer>
-<section style="padding:60px 5%;background:#f8f2e5;text-align:center">
-<h2 style="color:#956c24">අපගේ නවතම ධර්ම දේශනා</h2>
-<p>අන්දරවැව ධර්මදූත ආශ්‍රමයේ YouTube වීඩියෝ</p>
 
-<div style="max-width:800px;margin:25px auto">
-<iframe
-width="100%"
-height="400"
-src="https://www.youtube.com/embed?listType=user_uploads&list=DarmaduthaTempleAndarawewa"
-title="Darmadutha Temple Videos"
-frameborder="0"
-allowfullscreen>
-</iframe>
-</div>
-
-<a href="https://www.youtube.com/@DarmaduthaTempleAndarawewa"
-target="_blank"
-style="display:inline-block;background:#b68a36;color:white;padding:14px 25px;border-radius:25px;text-decoration:none">
-YouTube Channel එක Subscribe කරන්න
-</a>
-</section>
- <section style="background:#123d28; color:white; padding:35px 15px; text-align:center;">
-
-  <h2 style="color:#f5d477;">
-    අපගේ YouTube නාලිකාව
-  </h2>
-
-  <img src="logo.png"
-       alt="Darmadutha Temple Logo"
-       style="width:150px; height:150px; object-fit:cover; border-radius:50%;">
-
-  <h3>අන්දරවැව ධර්මදූත ආශ්‍රමය</h3>
-
-  <p>Darmadutha Temple Andarawewa</p>
-
-  <a href="https://www.youtube.com/@DarmaduthaTempleAndarawewa"
-     target="_blank"
-     style="background:#e60000; color:white; padding:13px 25px;
-     border-radius:25px; text-decoration:none; display:inline-block;">
-     ▶ YouTube Channel එකට පිවිසෙන්න
-  </a>
-
-</section>
 </body>
 </html>
